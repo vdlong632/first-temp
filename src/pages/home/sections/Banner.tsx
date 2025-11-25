@@ -5,7 +5,7 @@ import PrimaryButton from "../../../ui/PrimaryButton";
 export default function Banner() {
     return (
         <Box sx={{ width: "100%", py: 12 }}>
-            <Container maxWidth="lg">
+            <Container maxWidth="lg" disableGutters>
 
                 <Grid container spacing={6} alignItems="center">
 
